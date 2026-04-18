@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Color Switcher Website</h1>
+
+        <p>Click the buttons below to change the background and text colors of the page.</p>
+
+        <div class="buttons">
+            <button onclick="setTheme('#ffffff' , '#111111', false)">Light</button>
+            <button onclick="setTheme('#111111' ,'#ffffff' )">Dark</button>
+            <button onclick="setTheme('#1e3a8a' ,'#f8fafc' )">Blue</button>
+            <button onclick="setTheme('#14532d' ,'#ecfdf5' )">Green</button>
+            <button onclick="setTheme('#7c2d12' ,'#fff7ed' )">Orange</button>
+            <button onclick="setTheme('#4a044e' ,'#fdf4ff' )">Purple</button>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

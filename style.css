@@ -1,0 +1,82 @@
+:root {
+    --bg-color: #ffffff;
+    --text-color: #111111;
+    --card-color: rgba(0, 0, 0, 0,06);
+    --button-bg: #111111;
+    --button-text: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif
+}
+
+body {
+    background: var(--bg-color);
+    color: var(--text-color);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.4s ease, color 0.4s ease;
+    padding: 20px;
+}
+
+.container {
+    max-width: 700px;
+    width: 100%;
+    text-align: center;
+    background: var(--card-color);
+    padding: 40px 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    transition: background 0.4s ease;
+
+}
+
+/* max mara ar gascdes -  width: 100%; */
+
+h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+
+
+}
+/* ert xazzea*/
+/* Tu ar eteva qvemot gaanawilos, gamoiyenos sivrce sworad */
+
+button {
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 12px 20px;
+    border-radius: 12px;    
+    font-size: 16px;
+    font-weight: bold;
+    background: var(--button-bg);
+    color: var(--button-text);
+    transition: background 0.4s ease;
+
+}
+
+
+
+
+button:hover {
+    opacity: 0.9;
+}
+/* gamwirvales xdis */
